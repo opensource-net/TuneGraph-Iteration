@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterAll } from "vitest";
 import { login, callback, refreshToken } from "../controllers/authController";
 import type { Request, Response, NextFunction } from "express";
-import { afterEach } from "node:test";
+import { afterEach } from "vitest";
 import { error } from "console";
 import { ok } from "assert";
 import { json } from "stream/consumers";

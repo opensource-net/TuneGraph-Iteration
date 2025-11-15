@@ -203,6 +203,6 @@ export const getUserProfile = async (req: Request, res: Response) => {
     // Return the user profile data
     res.status(200).json(data)
   } catch (error: unknown) {
-    handleError(error, res, 'Failed to fetch user profile')
+    handleError({error: 'Failed to fetch user profile'})
   }
 }
