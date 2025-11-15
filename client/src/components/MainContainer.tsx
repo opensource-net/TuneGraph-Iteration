@@ -66,8 +66,8 @@ const MainContainer = () => {
                 <TopSongs timeRange={timeRange} />
               )}
             </div>
-            <div className="flex flex-col align-middle justify-center mt-6 bg-slate-900 rounded-lg border border-slate-800 p-8">
-              <h1 className="text-white text-center text-3xl font-bold pb-8">
+            <div className="flex flex-col align-middle justify-center mt-6 bg-slate-900 rounded-lg border border-slate-800 sm:p-8 p-4">
+              <h1 className=" text-center text-2xl text-slate-200 font-semibold pb-8">
                 Your Top Artists' Popularity
               </h1>
               <ArtistChart timeRange={timeRange} />
