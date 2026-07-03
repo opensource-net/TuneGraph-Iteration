@@ -19,9 +19,4 @@ coverage/
 
 # Misc
 *.local
-node_modules
-node_modules
-node_modules
-node_modules
-node_modules
-node_modules
+repomix-output.xml
